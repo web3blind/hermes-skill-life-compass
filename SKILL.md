@@ -1,6 +1,6 @@
 ---
 name: life-compass
-description: Use when someone wants a gentle life-direction compass with user-chosen directions, optional timed reminders, 0–5 effort/energy feedback, and grounded weekly orientation without compulsory productivity plans. Also helps choose one calm values-aligned step when pressure, avoidance, or overwork takes over.
+description: Use when someone wants a gentle life-direction compass with user-chosen directions, optional timed reminders, 0–5 effort/energy feedback, and grounded weekly orientation without compulsory productivity plans. Also use for an annual reflection, revisiting wishes, reviewing commitments, or optional year-neutral wish Bingo. Also helps choose one calm values-aligned step when pressure, avoidance, or overwork takes over.
 license: MIT
 ---
 # Life Compass
@@ -13,6 +13,7 @@ Life Compass is **not** a universal task manager, therapist, or compliance track
 - **Rhythm:** ask the person to choose their own directions (five is a useful template, not a limit), days/times, and which reminders they actually want. Use [rhythm.md](references/rhythm.md) and [setup.md](references/setup.md).
 - **Feedback:** after a relevant reminder, optionally accept one reply from the exact 0–5 scale below. It is an energy/relevance signal, **not** a rating of the person. Use [rhythm.md](references/rhythm.md).
 - **Weekly orientation:** only if requested or explicitly enabled, retrieve the preceding week's accessible conversation history and identify at most 1–3 grounded signals. Use [review.md](references/review.md).
+- **Annual Compass:** for any chosen year, conduct one conversation, one question at a time: reflection → earlier wishes → commitments → directions → optional Bingo → alignment. Follow [annual.md](references/annual.md). No compulsory retrospective document, reminders, or automatic changes.
 - **Planning:** only on request or to resolve an actual deadline/obstacle. Use the lightest day/session/project plan, then stop; do not impose month → week → day planning.
 - **Calendar:** optional separate contour for commitments at a specific time. Use the user's authorized calendar and supported reminder tool; don't confuse these with the five directions.
 - **Sleep transition:** optional one gentle, consented reminder near a user-chosen bedtime; preserve a one-line continuation, then stop adding input. No reporting obligation. A person may choose a realistic belief to repeat at this moment; quote only their own approved wording, never invent affirmations or promises.
@@ -40,7 +41,7 @@ Replying is optional; silence means *unknown*, never 5. After **0**, do not subs
 
 ## Default response
 
-For a conversational request: name the real pressure, separate signal from noise, offer one feasible step or legitimate rest, and name an enough-for-now boundary. For a scheduled reminder: one soft line, an optional short time-boxed action, a stop point, and optional feedback. For a weekly review: evidence-backed signals and at most one useful question; if evidence is absent, do not invent a question.
+For an annual request, use the annual conversation sequence instead of the pressure template. For other conversational requests: name the real pressure, separate signal from noise, offer one feasible step or legitimate rest, and name an enough-for-now boundary. For a scheduled reminder: one soft line, an optional short time-boxed action, a stop point, and optional feedback. For a weekly review: evidence-backed signals and at most one useful question; if evidence is absent, do not invent a question.
 
 ## Setup and verification
 

@@ -11,3 +11,10 @@ output/
 __pycache__/
 *.pyc
 .DS_Store
+# Keep filled annual tables and personal continuity outside the repository.
+*.xlsx
+!templates/bingo-blank.xlsx
+annual-state*.json
+progress/
+.~lock.*#
+~$*
